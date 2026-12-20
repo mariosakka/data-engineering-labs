@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Content-Type: application/octet-stream
+Date: Tue, 08 Dec 2026 01:58:12 GMT
+Server: istio-envoy
+Access-Control-Expose-Headers: X-RequestId,x-ms-request-id,X-RequestId-Forwarded,X-Metered-Usage
+Transfer-Encoding: chunked
+x-requestid: da99cbfa-dcd2-437a-81b5-4e7bd476edc6
+x-ms-request-id: da99cbfa-dcd2-437a-81b5-4e7bd476edc6
+x-metered-usage: 285
+x-envoy-upstream-service-time: 1422
+apim-request-id: da99cbfa-dcd2-437a-81b5-4e7bd476edc6
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Content-Type-Options: nosniff
+x-ms-region: Switzerland North
+

@@ -1,3 +1,11 @@
 desktop.ini
 *.pdf
 *.pbix
+*.wav
+*.war
+*.zip
+*backup*
+Kits/
+build/
+obj/
+bin/
